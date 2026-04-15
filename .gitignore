@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Dependencies
+node_modules/
+dist/
+build/
+
+# IDE files
+.vscode/
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
